@@ -1,6 +1,6 @@
 {
   "user": "lczhuigz",
-  "updatedAt": "2026-12-08T13:05:16.068Z",
+  "updatedAt": "2026-12-09T14:41:03.320Z",
   "repos": 29,
   "followers": 21,
   "following": 56,
@@ -10,6 +10,10 @@
     {
       "name": "C",
       "count": 10
+    },
+    {
+      "name": "Python",
+      "count": 3
     },
     {
       "name": "Vue",
@@ -22,12 +26,8 @@
     {
       "name": "Java",
       "count": 2
-    },
-    {
-      "name": "Python",
-      "count": 2
     }
   ],
-  "lastPush": "2026-12-08T12:07:06Z",
+  "lastPush": "2026-12-09T14:40:13Z",
   "reposScanned": 27
 }

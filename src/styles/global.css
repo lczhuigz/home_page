@@ -393,6 +393,7 @@ p {
   place-items: center;
   width: 32px;
   height: 32px;
+  object-fit: cover;
   border-radius: 9px;
   background: var(--gradient);
   color: #fff;

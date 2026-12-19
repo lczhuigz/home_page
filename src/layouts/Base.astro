@@ -47,8 +47,8 @@ const personJsonLd = {
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/avatar.jpg" />
+    <link rel="icon" href={site.brandMarkImage || '/favicon.svg'} />
+    <link rel="apple-touch-icon" href={site.brandMarkImage || '/avatar.jpg'} />
     <meta name="theme-color" content="#06060b" media="(prefers-color-scheme: dark)" />
     <meta name="theme-color" content="#f4f4f9" media="(prefers-color-scheme: light)" />
     <meta name="author" content={site.name} />

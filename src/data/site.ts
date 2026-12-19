@@ -15,6 +15,8 @@ export const site = {
     'lczhuigz 的个人主页：计算机科学与技术专业在读，方向是嵌入式与 FPGA。记录 C/C++、单片机、FPGA 与硬件调试，也写 Linux 和前端折腾笔记。',
   keywords: ['lczhuigz', '个人主页', '博客', 'Linux', '单片机', '前端', 'Astro'],
   locale: 'zh-CN',
+  /** 浏览器标签页图标以及导航栏、页脚品牌标记的图片 URL；留空时 favicon 回退为 /favicon.svg，品牌标记回退显示站点名首字母 */
+  brandMarkImage: '/avatar.jpg',
   avatar: '/avatar.jpg',
   email: 'lczhuigz@163.com',
   github: 'https://github.com/lczhuigz',

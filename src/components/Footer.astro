@@ -12,7 +12,13 @@ const footLinks = nav.filter((item) => item.label !== '首页');
     <div class="footer__grid">
       <div class="footer__brand">
         <a class="brand" href="/">
-          <span class="brand__mark" aria-hidden="true">{site.name.slice(0, 1).toUpperCase()}</span>
+          {
+            site.brandMarkImage ? (
+              <img class="brand__mark" src={site.brandMarkImage} alt="" width="32" height="32" decoding="async" />
+            ) : (
+              <span class="brand__mark" aria-hidden="true">{site.name.slice(0, 1).toUpperCase()}</span>
+            )
+          }
           <span class="brand__text">{site.name}</span>
         </a>
         <p>{site.tagline}</p>

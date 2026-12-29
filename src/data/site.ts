@@ -48,6 +48,8 @@ export const socials: Social[] = [
   { label: '抖音', href: 'https://www.douyin.com/user/MS4wLjABAAAAqf_sgaer0yOK3WFpoxUuIDXEmaOxOe-nB3JQRYKV2ALPnp0nRjZO-jBp3vc0PKph', icon: 'tiktok'},
   { label: 'Gitee', href: 'https://gitee.com/lczhuigz', icon: 'gitee' },
   { label: 'GitCode', href: 'https://gitcode.com/lczhuigz', icon: 'git' },
+  { label: 'X', href: 'https://x.com/lczhuigz', icon: 'x' },
+  { label: 'Linkedin', href: 'https://www.linkedin.com/in/lczhuigz/', icon: 'linkedin' },
   { label: '邮箱', href: 'mailto:lczhuigz@163.com', icon: 'mail', external: false },
 ];
 
@@ -65,13 +67,13 @@ export const nav: NavItem[] = [
 ];
 
 /** 首屏滚动出现的关键词 */
-export const rotatingWords = ['写代码', '折腾 Linux', '骑单车', '拆单片机', '拍照片'];
+export const rotatingWords = ['写代码', '折腾 Linux', '骑单车', '玩单片机', '拍照片'];
 
 /** 跑马灯里的技能关键词 */
 export const skillTicker = [
   'C', 'C++', 'Python', 'Verilog', 'STM32', 'ESP32', 'FPGA',
   'Keil', 'STM32CubeMX', 'Git', 'Linux / WSL', 'Docker',
-  'I2C / SPI / UART / CAN', 'Hexo', 'Cloudflare', 'Astro',
+  'I2C / SPI / UART', 'Hexo', 'Cloudflare', 'Astro',
 ];
 
 /** 关于页的「快问快答」 */

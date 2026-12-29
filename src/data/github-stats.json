@@ -1,9 +1,9 @@
 {
   "user": "lczhuigz",
-  "updatedAt": "2026-12-19T07:46:30.316Z",
-  "repos": 29,
-  "followers": 22,
-  "following": 56,
+  "updatedAt": "2026-12-29T09:24:43.549Z",
+  "repos": 31,
+  "followers": 21,
+  "following": 55,
   "stars": 17,
   "forks": 3,
   "topLanguages": [
@@ -16,18 +16,18 @@
       "count": 3
     },
     {
-      "name": "Vue",
+      "name": "HTML",
       "count": 3
     },
     {
-      "name": "HTML",
-      "count": 3
+      "name": "JavaScript",
+      "count": 2
     },
     {
       "name": "Java",
       "count": 2
     }
   ],
-  "lastPush": "2026-12-19T03:34:10Z",
-  "reposScanned": 27
+  "lastPush": "2026-12-29T05:38:06Z",
+  "reposScanned": 29
 }
